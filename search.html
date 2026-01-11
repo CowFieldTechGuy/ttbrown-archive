@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search - T. Townsend Brown Archive</title>
+    <meta name="description" content="Search the T. Townsend Brown electrogravitics archive.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">TB</div>
+                <div class="logo-text">T. Townsend <span>Brown</span> Archive</div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="biography.html">Biography</a></li>
+                    <li><a href="science.html">Science</a></li>
+                    <li><a href="documents.html">Documents</a></li>
+                    <li><a href="b2-connection.html">B-2 Connection</a></li>
+                    <li><a href="controversy.html">Controversy</a></li>
+                    <li><a href="modern.html">Modern</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="search.html" class="active">Search</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Search the Archive</h1>
+        <p style="font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 2rem;">
+            Find specific information across all pages.
+        </p>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="search-input"
+                class="search-input"
+                placeholder="Search for topics, names, dates..."
+                autofocus
+            >
+        </div>
+
+        <div id="search-results" class="search-results"></div>
+
+        <section class="card" style="margin-top: 2rem;">
+            <h2>Browse by Topic</h2>
+            <div class="card-grid">
+                <div>
+                    <h3>People</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 0.25rem 0;"><a href="biography.html">Thomas Townsend Brown</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="science.html#biefeld">Paul Alfred Biefeld</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="resources.html#laviolette">Paul LaViolette</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="resources.html#schatzkin">Paul Schatzkin</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="resources.html#cook">Nick Cook</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="modern.html#pais">Salvatore Pais</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Concepts</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 0.25rem 0;"><a href="science.html">Biefeld-Brown Effect</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="science.html#ehd">Electrohydrodynamics</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="science.html#dielectric">Dielectric Materials</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="b2-connection.html#plasma">Plasma Stealth</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="controversy.html#vacuum">Vacuum Tests</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="modern.html#lifters">Lifters</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Documents</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 0.25rem 0;"><a href="documents.html#electrogravitics-systems">Electrogravitics Systems (1956)</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="documents.html#gravitics-situation">The Gravitics Situation (1956)</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="documents.html#winterhaven">Project Winterhaven</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="documents.html#cady">Cady Report (1952)</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="documents.html#patents">Brown's Patents</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="documents.html#aviation-week">Aviation Week (1992)</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Timeline</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 0.25rem 0;"><a href="biography.html">1920s - Discovery</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="documents.html#patents">1928 - First Patent</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="controversy.html#cady">1952 - Navy Investigation</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="documents.html#electrogravitics-systems">1956 - Key Reports</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="controversy.html#disappeared">1957 - Research Vanishes</a></li>
+                        <li style="padding: 0.25rem 0;"><a href="b2-connection.html">1992 - B-2 Disclosure</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="card" style="margin-top: 1.5rem;">
+            <h2>Popular Searches</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                <button class="tag blue" onclick="searchFor('B-2 bomber')">B-2 bomber</button>
+                <button class="tag blue" onclick="searchFor('vacuum test')">vacuum test</button>
+                <button class="tag blue" onclick="searchFor('ionic wind')">ionic wind</button>
+                <button class="tag blue" onclick="searchFor('Project Winterhaven')">Project Winterhaven</button>
+                <button class="tag blue" onclick="searchFor('1956 report')">1956 report</button>
+                <button class="tag blue" onclick="searchFor('Northrop')">Northrop</button>
+                <button class="tag blue" onclick="searchFor('NICAP')">NICAP</button>
+                <button class="tag blue" onclick="searchFor('patents')">patents</button>
+                <button class="tag blue" onclick="searchFor('lifters')">lifters</button>
+                <button class="tag blue" onclick="searchFor('LaViolette')">LaViolette</button>
+                <button class="tag blue" onclick="searchFor('classified')">classified</button>
+                <button class="tag blue" onclick="searchFor('dielectric')">dielectric</button>
+            </div>
+        </section>
+
+        <section class="card" style="margin-top: 1.5rem;">
+            <h2>Search Tips</h2>
+            <ul style="color: var(--text-secondary);">
+                <li>Use specific terms like "Winterhaven" or "Cady report" for best results</li>
+                <li>Search for years (1952, 1956, 1992) to find events from specific times</li>
+                <li>Company names (Northrop, Boeing, Lockheed) will find industry connections</li>
+                <li>Technical terms (dielectric, capacitor, voltage) search science content</li>
+                <li>Results are ranked by relevance across all archive pages</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            T. Townsend Brown Archive — Research compilation for educational purposes.<br>
+            <a href="resources.html">View all sources and citations</a>
+        </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+    <script>
+        function searchFor(term) {
+            document.getElementById('search-input').value = term;
+            // Trigger input event
+            document.getElementById('search-input').dispatchEvent(new Event('input'));
+        }
+    </script>
+</body>
+</html>

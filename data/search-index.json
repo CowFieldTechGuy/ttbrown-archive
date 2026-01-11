@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "Thomas Townsend Brown - Biography Overview",
+    "page": "Biography",
+    "url": "biography.html",
+    "content": "Thomas Townsend Brown (March 18, 1905 - October 27, 1985) was an American inventor and physicist whose research on electrogravitics and the Biefeld-Brown effect made him one of the most controversial figures in 20th century physics. Born in Zanesville, Ohio, Brown showed early aptitude for electronics and physics. While still in high school in the 1920s, he discovered what would later be called the Biefeld-Brown effect while experimenting with X-ray tubes.",
+    "tags": ["biography", "inventor", "physicist", "Zanesville", "Ohio"]
+  },
+  {
+    "id": 2,
+    "title": "The Biefeld-Brown Effect Discovery",
+    "page": "Science",
+    "url": "science.html",
+    "content": "The Biefeld-Brown effect is an electrical phenomenon where high voltage applied to the electrodes of an asymmetric capacitor causes a net propulsive force toward the smaller electrode. Brown discovered this effect in the 1920s while experimenting with Coolidge X-ray tubes. When he applied high voltage to a tube placed on a scale, he noticed a mass difference depending on orientation, implying some kind of net force. Brown believed he had discovered a link between electricity and gravity.",
+    "tags": ["Biefeld-Brown", "effect", "discovery", "physics", "capacitor", "high voltage"]
+  },
+  {
+    "id": 3,
+    "title": "Project Winterhaven Proposal",
+    "page": "Documents",
+    "url": "documents.html",
+    "content": "Project Winterhaven was Brown's ambitious 1952-1953 research proposal for formally studying electrogravitation for aerospace propulsion. The formal document was titled Project Winterhaven: A Proposal For Joint Services Research and Development Contract prepared by The Townsend Brown Foundation. Brown's team courted major corporations including Stanford Research Institute, University of Chicago, Princeton Institute for Advanced Study, Franklin Institute, Lear Incorporated, and General Electric. The proposal outlined a saucer as the basis of a possible interceptor with Mach 3 capability.",
+    "tags": ["Winterhaven", "proposal", "1952", "1953", "military", "aerospace", "saucer"]
+  },
+  {
+    "id": 4,
+    "title": "1956 Electrogravitics Systems Report",
+    "page": "Documents",
+    "url": "documents.html#electrogravitics-systems",
+    "content": "Electrogravitics Systems: An Examination of Electrostatic Motion, Dynamic Counterbary and Barycentric Control was a 34-page report published in February 1956 by the Gravity Research Group of Aviation Studies International Limited in London. Report number GRG-013/56. Originally classified, it was declassified around 1990. The report surveyed industry antigravity research and documented that major aerospace contractors were actively researching electrostatic propulsion including Bell Aircraft, Boeing, Convair, Douglas Aircraft, General Electric, Glenn L. Martin, Lockheed, North American Aviation, Northrop, Sperry-Rand.",
+    "tags": ["1956", "report", "classified", "Aviation Studies", "London", "GRG-013/56"]
+  },
+  {
+    "id": 5,
+    "title": "The Gravitics Situation Report",
+    "page": "Documents",
+    "url": "documents.html#gravitics-situation",
+    "content": "The Gravitics Situation was a companion intelligence report published in 1956 by Gravity Rand Ltd, a division of Aviation Studies Ltd. The report revealed extensive antigravity research being conducted by leading aerospace scientists in Britain. Like the Electrogravitics Systems report, it was originally classified and later declassified. Dr. Paul LaViolette discovered this document through an interlibrary loan request at Wright-Patterson Air Force Base.",
+    "tags": ["Gravitics Situation", "1956", "Gravity Rand", "classified", "Britain"]
+  },
+  {
+    "id": 6,
+    "title": "B-2 Spirit Bomber Connection",
+    "page": "B-2 Connection",
+    "url": "b2-connection.html",
+    "content": "In March 1992, Aviation Week and Space Technology magazine disclosed that the B-2 Spirit stealth bomber electrostatically charges its exhaust stream and the leading edges of its wing-like body. The article by William B. Scott on pages 66-67 cited information from renegade West Coast scientists formerly associated with black research projects. Northrop had conducted wind tunnel tests in 1968 charging wing leading edges to high voltage, finding it could reduce drag and improve lift. The B-2's F118-100 engines are rated at only 17,300-19,000 lb thrust for an aircraft weighing 336,000 lb at takeoff, an anomalously low thrust-to-weight ratio.",
+    "tags": ["B-2", "bomber", "Northrop", "Aviation Week", "1992", "stealth", "electrostatic"]
+  },
+  {
+    "id": 7,
+    "title": "Plasma Stealth Technology",
+    "page": "B-2 Connection",
+    "url": "b2-connection.html#plasma",
+    "content": "Plasma stealth is a proposed process using ionized gas to reduce radar cross section. Ionized gas or plasma scatters radar beams more effectively than solid surfaces. Some theories suggest the B-2's charged leading edge creates a plasma sheath that enhances stealth beyond its shape. Jane's Defence editor Nick Cook investigated these claims in The Hunt for Zero Point. The charged exhaust may also rapidly cool the jet efflux to reduce thermal signature.",
+    "tags": ["plasma", "stealth", "radar", "ionized", "RCS", "Jane's"]
+  },
+  {
+    "id": 8,
+    "title": "1952 Navy Investigation - Cady Report",
+    "page": "Controversy",
+    "url": "controversy.html#cady",
+    "content": "In 1952, the Office of Naval Research commissioned physicist Willoughby M. Cady to investigate Brown's claims. Cady's final report dated September 15, 1952 concluded that the observed thrust was only electric wind - an electrohydrodynamic effect caused by ionized air, not anti-gravity. The Navy initially marked the report confidential but declassified it almost immediately, indicating they saw no military value worth keeping secret. However, Project Winterhaven had quietly made its way to the U.S. Air Force by late 1952.",
+    "tags": ["Navy", "Cady", "1952", "ONR", "investigation", "ionic wind"]
+  },
+  {
+    "id": 9,
+    "title": "Vacuum Test Experiments",
+    "page": "Controversy",
+    "url": "controversy.html#vacuum",
+    "content": "Multiple vacuum tests have been conducted to determine if the Biefeld-Brown effect persists without air. R.L. Talley in 1988 measured no thrust from Brown-style electrodes in 10^-6 torr vacuum. NASA scientist Jonathan Campbell tested a lifter in 2003 at 10^-7 torr with 50kV and found no thrust. Martin Tajmar in 2004 enclosed electrodes in a box excluding corona wind and observed no linear thrust. However, Brown's 1965 patent claimed force persists in vacuum, and some Paris tests showed thrust bursts during vacuum sparks at 70-220kV.",
+    "tags": ["vacuum", "test", "Talley", "NASA", "Tajmar", "debunk", "ionic wind"]
+  },
+  {
+    "id": 10,
+    "title": "Brown's Patents",
+    "page": "Documents",
+    "url": "documents.html#patents",
+    "content": "Thomas Townsend Brown filed multiple patents throughout his career. British Patent 300,311 (1928) for Method of Producing Force or Motion describing his gravitator device. US Patent 1,974,483 (1934) for Electrostatic Motor. US Patent 2,949,550 (1960) for Electrokinetic Apparatus. US Patent 3,018,394 (1962) for Electrokinetic Transducer. US Patent 3,022,430 (1962) for Electrokinetic Generator. US Patent 3,187,206 (1965) for Electrokinetic Apparatus claiming force persistence in vacuum.",
+    "tags": ["patents", "gravitator", "electrokinetic", "1928", "1960", "1965"]
+  },
+  {
+    "id": 11,
+    "title": "NICAP and UFO Research",
+    "page": "Biography",
+    "url": "biography.html#nicap",
+    "content": "Brown became involved in UFO research and in 1956 founded the National Investigations Committee On Aerial Phenomena (NICAP). The board included Donald Keyhoe and Rear Admiral Delmer S. Fahrney. Brown was forced out as director in 1957 amid allegations he was using funds to further anti-gravity research. NICAP became an influential force in civilian UFO research through 1970 and attracted attention from the CIA, with several high-level officers joining the organization.",
+    "tags": ["NICAP", "UFO", "1956", "Keyhoe", "Fahrney", "CIA"]
+  },
+  {
+    "id": 12,
+    "title": "Work in France - SNCASO",
+    "page": "Biography",
+    "url": "biography.html#france",
+    "content": "In 1955, Brown traveled to England and then France where he worked for La Société Nationale de Construction Aéronautique du Sud Ouest (SNCASO). In 1956, the aviation trade publication Interavia reported that Brown had made substantial progress in anti-gravity or electro-gravitic propulsion research. This period represented some of Brown's most promising work before research appeared to go classified.",
+    "tags": ["France", "SNCASO", "1955", "1956", "Interavia", "Europe"]
+  },
+  {
+    "id": 13,
+    "title": "Paul LaViolette Research",
+    "page": "Resources",
+    "url": "resources.html#laviolette",
+    "content": "Dr. Paul A. LaViolette (1947-2022) was president of the Starburst Foundation and author of Secrets of Antigravity Propulsion and Subquantum Kinetics. LaViolette was the first to reverse engineer the B-2's propulsion system according to Eugene Podkletnov. His subquantum kinetics theory proposes a unified framework linking electromagnetic and gravitational phenomena. LaViolette discovered the 1956 reports at Wright-Patterson AFB Technical Library where they were unlisted in the card catalog.",
+    "tags": ["LaViolette", "Starburst", "subquantum kinetics", "researcher", "author"]
+  },
+  {
+    "id": 14,
+    "title": "Nick Cook Investigation",
+    "page": "Resources",
+    "url": "resources.html#cook",
+    "content": "Nick Cook was aviation editor at Jane's Defence Weekly in the 1990s and won four Royal Aeronautical Society journalism awards. His 2001 book The Hunt for Zero Point details his ten-year investigation into anti-gravity technology. Cook investigated Nazi Germany research including Igor Witkowski's theory about a UFO-like device called Die Glocke. He traced US involvement beginning with recruitment of Nazi scientists after WWII. Cook found evidence suggesting Nazi scientists had tapped into zero point energy.",
+    "tags": ["Nick Cook", "Jane's", "Hunt for Zero Point", "Nazi", "Die Glocke"]
+  },
+  {
+    "id": 15,
+    "title": "Salvatore Pais Navy Patents",
+    "page": "Modern",
+    "url": "modern.html#pais",
+    "content": "Dr. Salvatore Pais filed unusual patents for the US Navy including a craft using inertial mass reduction device, high-frequency gravitational wave generator, plasma compression fusion device, and hybrid aerospace-underwater craft. Testing occurred from 2016-2019 at a cost of $508,000. The Pais Effect could not be proven to exist and the project was dropped. The craft patent expired in 2023 due to non-payment. Scientists called it pathological science heavy on jargon with little evidence.",
+    "tags": ["Pais", "Navy", "patents", "UFO patents", "inertial mass reduction", "2016"]
+  },
+  {
+    "id": 16,
+    "title": "Lifter Experiments",
+    "page": "Modern",
+    "url": "modern.html#lifters",
+    "content": "Lifters are amateur electrokinetic devices based on the Biefeld-Brown effect. They consist of lightweight asymmetric capacitors powered by high voltage that achieve flight through ionic wind propulsion. The Ionic Breeze air purifier commercialized Brown's 1960s electrokinetic fan technology. While lifters demonstrate real thrust, scientific consensus attributes this to electrohydrodynamic forces rather than antigravity. NASA's Breakthrough Propulsion Physics project concluded lifters are not viable candidates for breakthrough physics.",
+    "tags": ["lifters", "amateur", "ionic wind", "electrokinetic", "Ionic Breeze"]
+  },
+  {
+    "id": 17,
+    "title": "The Disappeared Research",
+    "page": "Controversy",
+    "url": "controversy.html#disappeared",
+    "content": "After 1957, open publications on electrogravitics largely disappeared. Author Paul Schatzkin filed FOIA requests for Brown's government records and received no records found responses. Yet private family archives confirm Brown worked with Navy and NRL on classified projects. The simultaneous halt of corporate research at Bell, Boeing, Convair, Douglas, GE, Lockheed, Northrop and others suggests either universal failure or classification. Agnew Bahnson, Brown's well-funded collaborator, died mysteriously in 1964 flying into power lines.",
+    "tags": ["disappeared", "classified", "FOIA", "Schatzkin", "Bahnson", "1957"]
+  },
+  {
+    "id": 18,
+    "title": "Paul Schatzkin Biography",
+    "page": "Resources",
+    "url": "resources.html#schatzkin",
+    "content": "Paul Schatzkin authored The Man Who Mastered Gravity, an intimate biography of Thomas Townsend Brown published in 2023. Schatzkin received personal archives from Brown's family including letters between Brown and the Naval Research Laboratory. His earlier unedited manuscript was published in 2009 as Defying Gravity: The Parallel Universe of T. Townsend Brown. Schatzkin visited Denison University archives researching Brown's time there. The official Brown family website ttbrown.com hosts his ongoing research.",
+    "tags": ["Schatzkin", "biography", "Man Who Mastered Gravity", "author", "archives"]
+  },
+  {
+    "id": 19,
+    "title": "Professor Paul Alfred Biefeld",
+    "page": "Science",
+    "url": "science.html#biefeld",
+    "content": "The Biefeld-Brown effect is named for Paul Alfred Biefeld, professor of physics and astronomy at Denison University. Brown attended Denison for one year and claimed Biefeld as his mentor and co-experimenter. However, as of 2004 Denison University claims they have no record of experiments or formal association between Brown and Biefeld. The extent of Biefeld's involvement in Brown's early work remains uncertain.",
+    "tags": ["Biefeld", "Denison", "professor", "mentor", "co-experimenter"]
+  },
+  {
+    "id": 20,
+    "title": "Electrohydrodynamics Explanation",
+    "page": "Science",
+    "url": "science.html#ehd",
+    "content": "Electrohydrodynamics or EHD is the mainstream scientific explanation for the Biefeld-Brown effect. When high voltage is applied to an asymmetric capacitor, ions are created at the sharp electrode and accelerated toward the larger electrode. These ions collide with neutral air molecules, transferring momentum and creating ionic wind or corona wind. This produces measurable thrust proportional to ion current and air density. In vacuum, ionic wind disappears because there are no air molecules to ionize and propel.",
+    "tags": ["electrohydrodynamics", "EHD", "ionic wind", "corona wind", "explanation"]
+  },
+  {
+    "id": 21,
+    "title": "Aerospace Companies Research 1950s",
+    "page": "Documents",
+    "url": "documents.html#companies",
+    "content": "The 1956 Electrogravitics Systems report documented that numerous aerospace companies were researching electrogravitics. Companies listed include Bell Aircraft, Boeing Airplane Company, Convair division of General Dynamics, Douglas Aircraft, General Electric, Glenn L. Martin Company, Hiller Helicopters, Lockheed Corporation, North American Aviation, Northrop Corporation, Sikorsky Aircraft, and Sperry division of Sperry-Rand. Countries with concurrent projects included Britain, France, Sweden, Canada, and Germany.",
+    "tags": ["Bell", "Boeing", "Convair", "Douglas", "GE", "Lockheed", "Northrop", "1950s"]
+  },
+  {
+    "id": 22,
+    "title": "Brown's Later Life",
+    "page": "Biography",
+    "url": "biography.html#later",
+    "content": "In the early 1960s Brown worked as a physicist for Electrokinetics Inc. of Bala Cynwyd, Pennsylvania. He worked at Martin Decker on prototype ionic fan and electrostatic loudspeaker projects but left in 1963 amid legal disputes. Brown went into semi-retirement in California. On October 27, 1985, Thomas Townsend Brown died at age 80. Shortly before death he shipped his collected papers and notebooks to a colleague in San Antonio for safekeeping. In 1987-88 a company obtained patents on ionic airflow fan citing Brown's work, later commercialized as Ionic Breeze.",
+    "tags": ["later life", "1960s", "Electrokinetics", "death", "1985", "legacy"]
+  },
+  {
+    "id": 23,
+    "title": "Thrust to Weight Ratio Mystery",
+    "page": "B-2 Connection",
+    "url": "b2-connection.html#thrust",
+    "content": "The B-2 Spirit's official engine specifications present a puzzle. The F118-100 engines produce 17,300-19,000 lb thrust at sea level according to Northrop Grumman and USAF. Yet the aircraft's maximum takeoff weight is 336,000 lb. This gives an extremely low thrust-to-weight ratio compared to other aircraft. Some researchers suggest this indicates additional propulsion assistance, possibly from the electrostatic charging systems disclosed in 1992. The discrepancy fuels speculation about classified propulsion technologies.",
+    "tags": ["thrust", "weight", "F118", "engines", "mystery", "propulsion"]
+  },
+  {
+    "id": 24,
+    "title": "Dielectric Materials Research",
+    "page": "Science",
+    "url": "science.html#dielectric",
+    "content": "Brown noted that the Biefeld-Brown effect force was proportional to the dielectric mass between capacitor plates. His gravitators used various dielectric materials to enhance the effect. Brown claimed thrust persisted even under insulating oil or vacuum conditions in some tests, though much weaker than in air. The specific dielectric constant and material properties appeared significant to the magnitude of observed forces. Modern researchers continue to investigate optimal dielectric configurations.",
+    "tags": ["dielectric", "materials", "capacitor", "gravitator", "oil", "research"]
+  },
+  {
+    "id": 25,
+    "title": "Aviation Week March 1992 Article",
+    "page": "B-2 Connection",
+    "url": "b2-connection.html#avweek",
+    "content": "The Aviation Week and Space Technology article Black World engineers scientists encourage using highly classified technology for civil applications appeared March 9, 1992 on pages 66-67. Written by William B. Scott, it disclosed that the B-2 charges its leading edges and exhaust stream. The information came from a small group of renegade West Coast scientists and engineers formerly associated with black research projects who broke their code of silence. This remains the primary public source for B-2 electrostatic technology claims.",
+    "tags": ["Aviation Week", "1992", "William Scott", "disclosure", "black projects"]
+  }
+]
